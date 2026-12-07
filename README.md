@@ -1,6 +1,6 @@
 # ai-code-review-agent
 
-[![CI](https://github.com/Sunil994923/ai-code-review-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Sunil994923/ai-code-review-agent/actions/workflows/ci.yml)
+[![CI](https://github.com/Sunil994923/engineering-portfolio/actions/workflows/ai-code-review-agent.yml/badge.svg)](https://github.com/Sunil994923/engineering-portfolio/actions/workflows/ai-code-review-agent.yml)
 ![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Claude API](https://img.shields.io/badge/LLM-Claude%20API-D97757?style=flat-square)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-ready-2088FF?style=flat-square&logo=githubactions&logoColor=white)
@@ -63,7 +63,7 @@ jobs:
   review:
     runs-on: ubuntu-latest
     steps:
-      - uses: Sunil994923/ai-code-review-agent@main
+      - uses: Sunil994923/engineering-portfolio/projects/ai-code-review-agent@main
         with:
           anthropic-api-key: ${{ secrets.ANTHROPIC_API_KEY }}
           min-severity: medium
