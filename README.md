@@ -1,9 +1,11 @@
 # ai-code-review-agent
 
-[![CI](https://github.com/Sunil994923/engineering-portfolio/actions/workflows/ai-code-review-agent.yml/badge.svg)](https://github.com/Sunil994923/engineering-portfolio/actions/workflows/ai-code-review-agent.yml)
+[![CI](https://github.com/Sunil994923/ai-code-review-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Sunil994923/ai-code-review-agent/actions/workflows/ci.yml)
 ![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Claude API](https://img.shields.io/badge/LLM-Claude%20API-D97757?style=flat-square)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-ready-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+> 🧩 **One order, end to end** · [order-integration-hub](https://github.com/Sunil994923/order-integration-hub) → [camel-integration-patterns](https://github.com/Sunil994923/camel-integration-patterns) → [python-order-integration-platform](https://github.com/Sunil994923/python-order-integration-platform) → [mysql-snowflake-pipeline](https://github.com/Sunil994923/mysql-snowflake-pipeline) → **ai-code-review-agent** · [all projects](https://github.com/Sunil994923)
 
 An LLM-powered pull request reviewer. It reads a PR diff, asks Claude for a review in a **strict, typed JSON schema**, checks every finding against the lines that actually changed, and posts a single GitHub review with inline comments.
 
@@ -63,7 +65,7 @@ jobs:
   review:
     runs-on: ubuntu-latest
     steps:
-      - uses: Sunil994923/engineering-portfolio/projects/ai-code-review-agent@main
+      - uses: Sunil994923/ai-code-review-agent@main
         with:
           anthropic-api-key: ${{ secrets.ANTHROPIC_API_KEY }}
           min-severity: medium
